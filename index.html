@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MarkeTalk — Simulador de Reuniones con IA para Marketing</title>
+  <meta name="description" content="Practica reuniones en inglés con un simulador de IA especializado en marketing. Gana fluidez, vocabulario y confianza en contextos reales: KPIs, presentaciones, negociación y más." />
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!--
+    =====================================================================
+    DATOS SOLICITADOS
+    - Email de contacto: saulcubillamartinez@gmail.com
+    - URLs de imágenes usadas (externas y locales provistas):
+      1) https://oxfordhousebcn.com/wp-content/uploads/6-Benefits-of-Studying-English-Online.jpg
+      2) https://images.contentstack.io/v3/assets/bltffa13a9594951d47/bltb6bf8b729edbf0ba/5e7d1bc29da207172a2c58e3/shutterstock_379532248.jpg?auto=webp&format=pjpg&quality=80&width=900&height=500&fit=crop
+      3) https://www.evirtualplus.com/wp-content/uploads/2022/02/ventajas-de-plataforma-de-cursos-ingles-online.jpg.webp
+    =====================================================================
+  -->
+
+  <style>
+    /* Pequeños refinamientos visuales adicionales */
+    .glass {
+      backdrop-filter: saturate(140%) blur(10px);
+      background: rgba(255,255,255,0.7);
+    }
+    .container-narrow { max-width: 1080px; }
+    .shadow-soft { box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+    .hero-gradient {
+      background: radial-gradient(1200px 600px at 85% 10%, rgba(59,130,246,0.15), transparent 60%),
+                  radial-gradient(800px 400px at 10% 90%, rgba(16,185,129,0.14), transparent 60%);
+    }
+  </style>
+</head>
+<body class="antialiased text-slate-800 bg-white">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-slate-100">
+    <nav class="container container-narrow mx-auto px-4 flex items-center justify-between h-16">
+      <a href="#home" class="flex items-center gap-2 font-semibold text-slate-900">
+        <span class="inline-block w-8 h-8 rounded-xl bg-gradient-to-tr from-blue-600 to-emerald-500"></span>
+        <span>MarkeTalk</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#como-funciona" class="text-sm hover:text-blue-600">Cómo funciona</a>
+        <a href="#valor" class="text-sm hover:text-blue-600">Propuesta de valor</a>
+        <a href="#testimonios" class="text-sm hover:text-blue-600">Testimonios</a>
+        <a href="#faq" class="text-sm hover:text-blue-600">FAQ</a>
+        <a href="#contacto" class="px-4 py-2 rounded-full bg-blue-600 text-white text-sm hover:bg-blue-700 shadow-soft">Solicitar demo</a>
+      </div>
+      <button id="menuBtn" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200">
+        <span class="sr-only">Abrir menú</span>
+        ☰
+      </button>
+    </nav>
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white">
+      <div class="container container-narrow mx-auto px-4 py-3 flex flex-col gap-3">
+        <a href="#como-funciona" class="text-sm hover:text-blue-600">Cómo funciona</a>
+        <a href="#valor" class="text-sm hover:text-blue-600">Propuesta de valor</a>
+        <a href="#testimonios" class="text-sm hover:text-blue-600">Testimonios</a>
+        <a href="#faq" class="text-sm hover:text-blue-600">FAQ</a>
+        <a href="#contacto" class="px-4 py-2 rounded-full bg-blue-600 text-white text-sm text-center hover:bg-blue-700 shadow-soft">Solicitar demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative overflow-hidden hero-gradient">
+    <div class="absolute inset-0 -z-10">
+      <img
+        src="https://images.contentstack.io/v3/assets/bltffa13a9594951d47/bltb6bf8b729edbf0ba/5e7d1bc29da207172a2c58e3/shutterstock_379532248.jpg?auto=webp&format=pjpg&quality=80&width=900&height=500&fit=crop"
+        alt="Equipo de marketing trabajando"
+        class="w-full h-full object-cover opacity-20">
+    </div>
+
+    <div class="container container-narrow mx-auto px-4 pt-16 pb-24 md:pt-24 md:pb-32 grid md:grid-cols-2 gap-8 items-center">
+      <div class="glass p-6 md:p-10 rounded-3xl shadow-soft">
+        <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-slate-900">
+          Reuniones en inglés, <span class="text-blue-600">sin miedo</span> y con <span class="text-emerald-600">resultados</span>
+        </h1>
+        <p class="mt-4 text-slate-700 text-lg">
+          Practica presentaciones, reportes de KPIs y negociación con un <strong>simulador de IA</strong> diseñado para marketing. Feedback inmediato en fluidez, vocabulario y pronunciación.
+        </p>
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <a href="#contacto" class="px-6 py-3 rounded-xl bg-blue-600 text-white font-medium hover:bg-blue-700 shadow-soft text-center">Solicitar demo</a>
+          <a href="#como-funciona" class="px-6 py-3 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-slate-900 font-medium text-center">Ver cómo funciona</a>
+        </div>
+        <div class="mt-6 flex items-center gap-4 text-sm text-slate-600">
+          <div class="flex -space-x-2">
+            <img src="https://www.evirtualplus.com/wp-content/uploads/2022/02/ventajas-de-plataforma-de-cursos-ingles-online.jpg.webp" alt="Personas aprendiendo" class="w-8 h-8 rounded-full object-cover ring-2 ring-white">
+            <img src="https://oxfordhousebcn.com/wp-content/uploads/6-Benefits-of-Studying-English-Online.jpg" alt="Clases online" class="w-8 h-8 rounded-full object-cover ring-2 ring-white">
+          </div>
+          <span>+100 profesionales de marketing ya lo han probado</span>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="absolute -inset-6 bg-gradient-to-tr from-blue-200 via-emerald-200 to-transparent rounded-[2rem] blur-2xl opacity-70"></div>
+        <div class="relative rounded-[2rem] overflow-hidden ring-1 ring-slate-200 shadow-2xl">
+          <img src="https://oxfordhousebcn.com/wp-content/uploads/6-Benefits-of-Studying-English-Online.jpg" alt="Simulación de reunión" class="w-full h-full object-cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / MARCAS -->
+  <section class="py-10 border-t border-slate-100">
+    <div class="container container-narrow mx-auto px-4 text-center">
+      <p class="text-sm uppercase tracking-wider text-slate-500">Pensado por y para marketing</p>
+      <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-6 items-center justify-items-center opacity-70">
+        <span class="text-slate-400 text-sm">SEO</span>
+        <span class="text-slate-400 text-sm">Paid Media</span>
+        <span class="text-slate-400 text-sm">Brand</span>
+        <span class="text-slate-400 text-sm">CRO</span>
+        <span class="text-slate-400 text-sm">Content</span>
+        <span class="text-slate-400 text-sm">Analytics</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALOR -->
+  <section id="valor" class="py-20">
+    <div class="container container-narrow mx-auto px-4">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Propuesta de valor</h2>
+        <p class="mt-4 text-lg text-slate-700">
+          Entrena situaciones reales de trabajo: stand-ups, status, reviews de campaña y presentaciones a cliente.
+          La IA se adapta a tu nivel, acento y objetivos—y te devuelve feedback práctico para aplicar hoy.
+        </p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 shadow-soft">
+          <h3 class="font-semibold text-slate-900">Contexto real de marketing</h3>
+          <p class="mt-2 text-slate-600 text-sm">Vocabulario de KPIs, briefings, performance y creatividad. Nada de diálogos genéricos.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 shadow-soft">
+          <h3 class="font-semibold text-slate-900">Feedback inmediato</h3>
+          <p class="mt-2 text-slate-600 text-sm">Pronunciación, claridad, collocations y expresiones más naturales para impactar.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 shadow-soft">
+          <h3 class="font-semibold text-slate-900">Mejora medible</h3>
+          <p class="mt-2 text-slate-600 text-sm">Historial de sesiones y recomendaciones de siguiente paso según tus errores comunes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section id="como-funciona" class="py-20 bg-slate-50">
+    <div class="container container-narrow mx-auto px-4">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Cómo funciona</h2>
+        <p class="mt-4 text-lg text-slate-700">Conviértelo en hábito con sesiones de 10–15 minutos.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-soft">
+          <div class="w-10 h-10 rounded-xl bg-blue-600 text-white grid place-content-center font-bold">1</div>
+          <h3 class="mt-4 font-semibold">Elige escenario</h3>
+          <p class="mt-2 text-sm text-slate-600">Status con cliente, revisión de KPIs, negociación, kick-off, retrospectiva.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-soft">
+          <div class="w-10 h-10 rounded-xl bg-blue-600 text-white grid place-content-center font-bold">2</div>
+          <h3 class="mt-4 font-semibold">Habla con la IA</h3>
+          <p class="mt-2 text-sm text-slate-600">Responde por voz o texto. La IA adapta dificultad, ritmo y acento.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-soft">
+          <div class="w-10 h-10 rounded-xl bg-blue-600 text-white grid place-content-center font-bold">3</div>
+          <h3 class="mt-4 font-semibold">Recibe feedback</h3>
+          <p class="mt-2 text-sm text-slate-600">3 aciertos + 3 mejoras accionables. Guarda tu progreso para la siguiente sesión.</p>
+        </div>
+      </div>
+
+      <div class="mt-12 rounded-3xl overflow-hidden ring-1 ring-slate-200 shadow-2xl">
+        <img src="https://www.evirtualplus.com/wp-content/uploads/2022/02/ventajas-de-plataforma-de-cursos-ingles-online.jpg.webp" alt="Interfaz de simulación" class="w-full h-full object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section id="testimonios" class="py-20">
+    <div class="container container-narrow mx-auto px-4">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Lo que dicen los profesionales</h2>
+        <p class="mt-4 text-lg text-slate-700">Historias reales tras 2 semanas de práctica.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <figure class="p-6 rounded-2xl border border-slate-200 shadow-soft">
+          <blockquote class="text-slate-700">“Llegué a mi QBR sin pánico: ensayé preguntas difíciles con IA y ganó claridad mi discurso.”</blockquote>
+          <figcaption class="mt-4 text-sm text-slate-500">Laura – Account Executive</figcaption>
+        </figure>
+        <figure class="p-6 rounded-2xl border border-slate-200 shadow-soft">
+          <blockquote class="text-slate-700">“Por fin entiendo a los británicos en las dailies. El control del ritmo me salvó.”</blockquote>
+          <figcaption class="mt-4 text-sm text-slate-500">Carlos – Director de Marketing</figcaption>
+        </figure>
+        <figure class="p-6 rounded-2xl border border-slate-200 shadow-soft">
+          <blockquote class="text-slate-700">“Me corrigió collocations y tonos para emails de presupuesto. Soné más profesional.”</blockquote>
+          <figcaption class="mt-4 text-sm text-slate-500">Sofía – Content Marketer</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20 bg-slate-50">
+    <div class="container container-narrow mx-auto px-4">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Preguntas frecuentes</h2>
+      </div>
+
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-soft">
+          <h3 class="font-semibold">¿Necesito un nivel mínimo de inglés?</h3>
+          <p class="mt-2 text-sm text-slate-600">Funciona desde A2 en adelante. La IA adapta preguntas y vocabulario a tu nivel.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-soft">
+          <h3 class="font-semibold">¿Puedo usarlo solo con texto?</h3>
+          <p class="mt-2 text-sm text-slate-600">Sí. Voz y texto están disponibles; puedes alternar según el entorno.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-soft">
+          <h3 class="font-semibold">¿Cuánto dura cada sesión?</h3>
+          <p class="mt-2 text-sm text-slate-600">Recomendamos sesiones de 10–15 minutos, 4–5 veces por semana.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-soft">
+          <h3 class="font-semibold">¿Qué métricas puedo seguir?</h3>
+          <p class="mt-2 text-sm text-slate-600">Fluidez, claridad, pronunciación, collocations y vocabulario específico de marketing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-20">
+    <div class="container container-narrow mx-auto px-4">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Solicita tu demo</h2>
+        <p class="mt-4 text-lg text-slate-700">Te contactaremos en 24–48h laborales. También puedes escribir a <a href="mailto:saulcubillamartinez@gmail.com" class="text-blue-600 underline">saulcubillamartinez@gmail.com</a>.</p>
+      </div>
+
+      <form id="leadForm" class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-4 bg-white p-6 md:p-8 rounded-3xl border border-slate-200 shadow-soft">
+        <div class="md:col-span-1">
+          <label for="name" class="block text-sm font-medium text-slate-700">Nombre completo</label>
+          <input id="name" name="name" type="text" required placeholder="Tu nombre" class="mt-2 w-full rounded-xl border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+        </div>
+
+        <div class="md:col-span-1">
+          <label for="email" class="block text-sm font-medium text-slate-700">Email</label>
+          <input id="email" name="email" type="email" required placeholder="tu@email.com" class="mt-2 w-full rounded-xl border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+        </div>
+
+        <div class="md:col-span-1">
+          <label for="company" class="block text-sm font-medium text-slate-700">Empresa</label>
+          <input id="company" name="company" type="text" placeholder="Tu empresa" class="mt-2 w-full rounded-xl border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+        </div>
+
+        <div class="md:col-span-1">
+          <label for="role" class="block text-sm font-medium text-slate-700">Cargo</label>
+          <input id="role" name="role" type="text" placeholder="Ej. Account Executive, CMO" class="mt-2 w-full rounded-xl border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+        </div>
+
+        <div class="md:col-span-2">
+          <label for="country" class="block text-sm font-medium text-slate-700">País / Ciudad</label>
+          <input id="country" name="country" type="text" placeholder="Ej. España, Madrid" class="mt-2 w-full rounded-xl border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+        </div>
+
+        <div class="md:col-span-2">
+          <label for="goal" class="block text-sm font-medium text-slate-700">Objetivo principal</label>
+          <select id="goal" name="goal" class="mt-2 w-full rounded-xl border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+            <option value="">Selecciona una opción</option>
+            <option>Mejorar fluidez en reuniones</option>
+            <option>Preparar presentaciones</option>
+            <option>Negociación con clientes</option>
+            <option>Comprensión de distintos acentos</option>
+            <option>Otra</option>
+          </select>
+        </div>
+
+        <div class="md:col-span-2">
+          <label for="message" class="block text-sm font-medium text-slate-700">Mensaje</label>
+          <textarea id="message" name="message" rows="4" placeholder="Cuéntanos tu caso (nivel, retos, tipo de reuniones)" class="mt-2 w-full rounded-xl border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500"></textarea>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col sm:flex-row gap-3 items-start sm:items-center justify-between">
+          <div class="flex items-center gap-2 text-xs text-slate-500">
+            <input id="terms" type="checkbox" required class="rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
+            <label for="terms">Acepto la política de privacidad y el tratamiento de mis datos.</label>
+          </div>
+          <button id="submitBtn" type="submit" class="px-6 py-3 rounded-xl bg-blue-600 text-white font-medium hover:bg-blue-700 shadow-soft">
+            Enviar solicitud
+          </button>
+        </div>
+
+        <p id="formMsg" class="md:col-span-2 text-sm mt-2"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 border-t border-slate-100">
+    <div class="container container-narrow mx-auto px-4 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <p class="text-sm text-slate-500">&copy; <span id="year"></span> MarkeTalk. Todos los derechos reservados.</p>
+      <a href="mailto:saulcubillamartinez@gmail.com" class="text-sm text-blue-600 underline">saulcubillamartinez@gmail.com</a>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    // ===== CONFIGURA AQUÍ EL ENDPOINT DEL FORMULARIO =====
+    // Reemplaza la URL por la que nos proporciones (POST). Ejemplo:
+    // const FORM_ENDPOINT = 'https://tu-dominio.com/api/leads';
+    const FORM_ENDPOINT = 'https://example.com/api/lead';
+
+    const form = document.getElementById('leadForm');
+    const btn = document.getElementById('submitBtn');
+    const msg = document.getElementById('formMsg');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      msg.textContent = '';
+      btn.disabled = true;
+      btn.classList.add('opacity-60');
+      btn.textContent = 'Enviando...';
+
+      const data = {
+        name: form.name.value.trim(),
+        email: form.email.value.trim(),
+        company: form.company.value.trim(),
+        role: form.role.value.trim(),
+        country: form.country.value.trim(),
+        goal: form.goal.value,
+        message: form.message.value.trim(),
+        source: 'landing_marketalk'
+      };
+
+      try {
+        const res = await fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data)
+        });
+
+        if (!res.ok) throw new Error('Respuesta no válida');
+
+        msg.textContent = '¡Gracias! Hemos recibido tu solicitud. Te contactaremos muy pronto.';
+        msg.className = 'md:col-span-2 text-sm mt-2 text-emerald-700';
+        form.reset();
+      } catch (error) {
+        console.error(error);
+        msg.textContent = 'Hubo un problema al enviar el formulario. Por favor, inténtalo de nuevo o escribe a saulcubillamartinez@gmail.com.';
+        msg.className = 'md:col-span-2 text-sm mt-2 text-rose-600';
+      } finally {
+        btn.disabled = false;
+        btn.classList.remove('opacity-60');
+        btn.textContent = 'Enviar solicitud';
+      }
+    });
+
+    // mobile menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
